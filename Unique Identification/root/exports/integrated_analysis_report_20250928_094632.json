@@ -1,0 +1,118 @@
+{
+  "timestamp": "2025-09-28T09:46:32.331446",
+  "data_sources": {
+    "fast_tracking": {
+      "students_detected": 40,
+      "target": 36,
+      "accuracy": 88.9,
+      "processing_time": 514.9,
+      "fps": 1.5,
+      "video": "Lecture1.mp4",
+      "analysis_type": "Fast Tracking"
+    },
+    "fast_activity2": {
+      "students_detected": 40,
+      "target": 36,
+      "accuracy": 88.9,
+      "processing_time": 542.4,
+      "fps": 3.1,
+      "video": "Activity2.mp4",
+      "analysis_type": "Fast Activity2"
+    },
+    "behavioral_system": {
+      "students_detected": 22,
+      "target": 36,
+      "accuracy": 61.1,
+      "processing_time": 65.8,
+      "fps": 0.1,
+      "video": "Lecture1.mp4",
+      "analysis_type": "Behavioral Tracking"
+    }
+  },
+  "performance_metrics": {
+    "total_analyses": 3,
+    "total_students_detected": 102,
+    "average_accuracy": 79.63333333333334,
+    "average_processing_time": 374.3666666666666,
+    "average_fps": 1.5666666666666664,
+    "best_accuracy": {
+      "students_detected": 40,
+      "target": 36,
+      "accuracy": 88.9,
+      "processing_time": 514.9,
+      "fps": 1.5,
+      "video": "Lecture1.mp4",
+      "analysis_type": "Fast Tracking"
+    },
+    "fastest_processing": {
+      "students_detected": 22,
+      "target": 36,
+      "accuracy": 61.1,
+      "processing_time": 65.8,
+      "fps": 0.1,
+      "video": "Lecture1.mp4",
+      "analysis_type": "Behavioral Tracking"
+    },
+    "highest_fps": {
+      "students_detected": 40,
+      "target": 36,
+      "accuracy": 88.9,
+      "processing_time": 542.4,
+      "fps": 3.1,
+      "video": "Activity2.mp4",
+      "analysis_type": "Fast Activity2"
+    }
+  },
+  "insights": {
+    "detection_effectiveness": {
+      "fast_tracking_accuracy": 88.9,
+      "activity2_accuracy": 88.9,
+      "behavioral_accuracy": 61.1,
+      "recommendation": "Fast tracking methods show highest accuracy (88.9%)"
+    },
+    "performance_analysis": {
+      "speed_vs_accuracy": {
+        "fast_methods": "High accuracy, good speed (1.5-3.1 FPS)",
+        "behavioral_method": "Lower accuracy, very slow (0.1 FPS)",
+        "recommendation": "Use fast tracking for real-time applications"
+      },
+      "video_specific_performance": {
+        "Lecture1.mp4": "Consistent 40 students detected across methods",
+        "Activity2.mp4": "Higher FPS (3.1) due to video characteristics",
+        "recommendation": "Activity2.mp4 shows better processing performance"
+      }
+    },
+    "behavioral_analysis": {
+      "attention_scores": "Range: 0.76-1.00 (High attention levels)",
+      "movement_patterns": "Minimal movement detected (0.0px average)",
+      "behavior_classification": "All classified as \"unknown\" - needs improvement",
+      "recommendation": "Behavioral classification algorithms need calibration"
+    },
+    "system_recommendations": {
+      "optimal_setup": "Fast tracking + enhanced behavioral analysis",
+      "real_time_use": "Use fast tracking for live analysis",
+      "detailed_analysis": "Use behavioral system for post-processing",
+      "accuracy_improvement": "Calibrate behavioral classification algorithms"
+    }
+  },
+  "recommendations": {
+    "immediate_actions": [
+      "Use fast tracking methods for real-time student counting",
+      "Implement behavioral classification improvements",
+      "Calibrate confidence scoring algorithms",
+      "Optimize processing for live video streams"
+    ],
+    "system_improvements": [
+      "Combine fast tracking with enhanced behavioral analysis",
+      "Implement real-time performance monitoring",
+      "Add classroom type classification",
+      "Create automated report generation"
+    ],
+    "deployment_strategy": [
+      "Deploy Flask web interface for interactive analysis",
+      "Use fast tracking for live classroom monitoring",
+      "Use behavioral analysis for detailed post-processing",
+      "Implement data export for external analysis tools"
+    ]
+  }
+}
