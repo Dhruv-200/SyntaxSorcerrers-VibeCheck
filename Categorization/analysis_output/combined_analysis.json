@@ -1,0 +1,134 @@
+{
+  "video_summaries": {
+    "Activity": {
+      "total_people_detected": 21,
+      "average_people": 16.27777777777778,
+      "average_engagement": 0.6965521447922876,
+      "engagement_std": 0.14728791773031452,
+      "activity_distribution": {
+        "focused_individual": 109,
+        "structured_group_work": 54,
+        "mixed_activity": 17
+      },
+      "high_engagement_periods": 88,
+      "low_engagement_periods": 0,
+      "structured_activity_periods": 54,
+      "chaos_periods": 0
+    },
+    "Activity2": {
+      "total_people_detected": 20,
+      "average_people": 15.261111111111111,
+      "average_engagement": 0.7074298283506317,
+      "engagement_std": 0.1569471186159567,
+      "activity_distribution": {
+        "focused_individual": 103,
+        "structured_group_work": 58,
+        "mixed_activity": 19
+      },
+      "high_engagement_periods": 89,
+      "low_engagement_periods": 0,
+      "structured_activity_periods": 58,
+      "chaos_periods": 0
+    },
+    "Choas": {
+      "total_people_detected": 24,
+      "average_people": 15.783333333333333,
+      "average_engagement": 0.398949527579888,
+      "engagement_std": 0.14974991850209432,
+      "activity_distribution": {
+        "mixed_activity": 141,
+        "chaos_unstructured": 71,
+        "structured_group_work": 28
+      },
+      "high_engagement_periods": 18,
+      "low_engagement_periods": 71,
+      "structured_activity_periods": 28,
+      "chaos_periods": 71
+    },
+    "Choas2": {
+      "total_people_detected": 23,
+      "average_people": 14.9875,
+      "average_engagement": 0.37879844362606824,
+      "engagement_std": 0.14827172643306064,
+      "activity_distribution": {
+        "mixed_activity": 137,
+        "chaos_unstructured": 81,
+        "structured_group_work": 22
+      },
+      "high_engagement_periods": 16,
+      "low_engagement_periods": 81,
+      "structured_activity_periods": 22,
+      "chaos_periods": 81
+    },
+    "Lecture": {
+      "total_people_detected": 24,
+      "average_people": 21.0,
+      "average_engagement": 0.6167904279162837,
+      "engagement_std": 0.09274463435941196,
+      "activity_distribution": {
+        "structured_group_work": 288,
+        "lecture_presentation": 72
+      },
+      "high_engagement_periods": 72,
+      "low_engagement_periods": 0,
+      "structured_activity_periods": 360,
+      "chaos_periods": 0
+    },
+    "Lecture1": {
+      "total_people_detected": 23,
+      "average_people": 20.008333333333333,
+      "average_engagement": 0.6213031878325888,
+      "engagement_std": 0.09414254881071023,
+      "activity_distribution": {
+        "structured_group_work": 288,
+        "lecture_presentation": 72
+      },
+      "high_engagement_periods": 72,
+      "low_engagement_periods": 0,
+      "structured_activity_periods": 360,
+      "chaos_periods": 0
+    },
+    "Lecture2": {
+      "total_people_detected": 19,
+      "average_people": 16.15277777777778,
+      "average_engagement": 0.6199756980216138,
+      "engagement_std": 0.0892722312199926,
+      "activity_distribution": {
+        "structured_group_work": 288,
+        "lecture_presentation": 72
+      },
+      "high_engagement_periods": 72,
+      "low_engagement_periods": 0,
+      "structured_activity_periods": 360,
+      "chaos_periods": 0
+    },
+    "Lecture3": {
+      "total_people_detected": 25,
+      "average_people": 21.95277777777778,
+      "average_engagement": 0.6160766546268792,
+      "engagement_std": 0.0941338461602064,
+      "activity_distribution": {
+        "structured_group_work": 288,
+        "lecture_presentation": 72
+      },
+      "high_engagement_periods": 72,
+      "low_engagement_periods": 0,
+      "structured_activity_periods": 360,
+      "chaos_periods": 0
+    }
+  },
+  "overall_statistics": {
+    "total_videos_analyzed": 8,
+    "average_engagement_across_videos": 0.5833635161746521,
+    "average_presence_across_videos": 18.22061403508772,
+    "activity_distribution": {
+      "structured_group_work": 1314,
+      "mixed_activity": 314,
+      "lecture_presentation": 288,
+      "focused_individual": 212,
+      "chaos_unstructured": 152
+    },
+    "engagement_consistency": 0.1572983522011804
+  },
+  "trends": {}
+}

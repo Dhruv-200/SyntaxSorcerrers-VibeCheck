@@ -1,0 +1,3312 @@
+{
+  "video_info": {
+    "name": "Choas2",
+    "duration": 199.52,
+    "fps": 25.0,
+    "total_frames": 4988
+  },
+  "person_analysis": {
+    "Person_1": {
+      "total_frames": 67,
+      "active_frames": 30,
+      "activity_rate": 0.44776119402985076,
+      "average_engagement": 0.5053285174576497,
+      "activity_distribution": {
+        "highly_engaged": 20,
+        "disengaged": 18,
+        "moderately_engaged": 10,
+        "low_engagement": 19
+      },
+      "interaction_count": 0,
+      "motion_trajectory": [
+        [
+          137,
+          181
+        ],
+        [
+          137,
+          210
+        ],
+        [
+          140,
+          167
+        ],
+        [
+          162,
+          180
+        ],
+        [
+          169,
+          192
+        ],
+        [
+          130,
+          198
+        ],
+        [
+          146,
+          188
+        ],
+        [
+          156,
+          170
+        ],
+        [
+          153,
+          173
+        ],
+        [
+          160,
+          180
+        ],
+        [
+          139,
+          184
+        ],
+        [
+          161,
+          215
+        ],
+        [
+          152,
+          198
+        ],
+        [
+          138,
+          190
+        ],
+        [
+          139,
+          204
+        ],
+        [
+          162,
+          194
+        ],
+        [
+          150,
+          178
+        ],
+        [
+          144,
+          176
+        ],
+        [
+          175,
+          197
+        ],
+        [
+          168,
+          184
+        ],
+        [
+          154,
+          206
+        ],
+        [
+          163,
+          163
+        ],
+        [
+          153,
+          179
+        ],
+        [
+          155,
+          196
+        ],
+        [
+          139,
+          204
+        ],
+        [
+          149,
+          180
+        ],
+        [
+          127,
+          181
+        ],
+        [
+          174,
+          196
+        ],
+        [
+          162,
+          177
+        ],
+        [
+          129,
+          190
+        ],
+        [
+          128,
+          199
+        ],
+        [
+          148,
+          166
+        ],
+        [
+          164,
+          190
+        ],
+        [
+          159,
+          218
+        ],
+        [
+          149,
+          179
+        ],
+        [
+          164,
+          197
+        ],
+        [
+          140,
+          184
+        ],
+        [
+          141,
+          195
+        ],
+        [
+          162,
+          168
+        ],
+        [
+          131,
+          183
+        ],
+        [
+          135,
+          162
+        ],
+        [
+          174,
+          210
+        ],
+        [
+          136,
+          174
+        ],
+        [
+          139,
+          178
+        ],
+        [
+          159,
+          195
+        ],
+        [
+          167,
+          167
+        ],
+        [
+          122,
+          188
+        ],
+        [
+          151,
+          173
+        ],
+        [
+          154,
+          179
+        ],
+        [
+          154,
+          181
+        ],
+        [
+          150,
+          194
+        ],
+        [
+          145,
+          198
+        ],
+        [
+          126,
+          213
+        ],
+        [
+          137,
+          199
+        ],
+        [
+          143,
+          199
+        ],
+        [
+          132,
+          181
+        ],
+        [
+          124,
+          197
+        ],
+        [
+          171,
+          188
+        ],
+        [
+          175,
+          183
+        ],
+        [
+          137,
+          196
+        ],
+        [
+          170,
+          190
+        ],
+        [
+          138,
+          190
+        ],
+        [
+          152,
+          196
+        ],
+        [
+          163,
+          172
+        ],
+        [
+          160,
+          192
+        ],
+        [
+          126,
+          175
+        ],
+        [
+          168,
+          171
+        ]
+      ],
+      "personality_traits": {
+        "consistency": "variable",
+        "activity_preference": "highly_engaged",
+        "social_level": "low"
+      }
+    },
+    "Person_2": {
+      "total_frames": 67,
+      "active_frames": 8,
+      "activity_rate": 0.11940298507462686,
+      "average_engagement": 0.2756197899033743,
+      "activity_distribution": {
+        "low_engagement": 20,
+        "disengaged": 39,
+        "highly_engaged": 2,
+        "moderately_engaged": 6
+      },
+      "interaction_count": 0,
+      "motion_trajectory": [
+        [
+          294,
+          377
+        ],
+        [
+          322,
+          389
+        ],
+        [
+          294,
+          388
+        ],
+        [
+          301,
+          411
+        ],
+        [
+          287,
+          403
+        ],
+        [
+          302,
+          366
+        ],
+        [
+          295,
+          405
+        ],
+        [
+          293,
+          371
+        ],
+        [
+          303,
+          410
+        ],
+        [
+          289,
+          389
+        ],
+        [
+          297,
+          377
+        ],
+        [
+          308,
+          376
+        ],
+        [
+          322,
+          394
+        ],
+        [
+          286,
+          379
+        ],
+        [
+          302,
+          368
+        ],
+        [
+          326,
+          380
+        ],
+        [
+          289,
+          382
+        ],
+        [
+          288,
+          385
+        ],
+        [
+          313,
+          383
+        ],
+        [
+          308,
+          407
+        ],
+        [
+          319,
+          412
+        ],
+        [
+          293,
+          372
+        ],
+        [
+          278,
+          401
+        ],
+        [
+          302,
+          386
+        ],
+        [
+          283,
+          412
+        ],
+        [
+          299,
+          364
+        ],
+        [
+          329,
+          409
+        ],
+        [
+          278,
+          410
+        ],
+        [
+          285,
+          393
+        ],
+        [
+          277,
+          357
+        ],
+        [
+          279,
+          393
+        ],
+        [
+          291,
+          380
+        ],
+        [
+          314,
+          399
+        ],
+        [
+          322,
+          386
+        ],
+        [
+          315,
+          361
+        ],
+        [
+          304,
+          383
+        ],
+        [
+          308,
+          373
+        ],
+        [
+          303,
+          411
+        ],
+        [
+          280,
+          365
+        ],
+        [
+          295,
+          391
+        ],
+        [
+          315,
+          397
+        ],
+        [
+          281,
+          398
+        ],
+        [
+          316,
+          409
+        ],
+        [
+          308,
+          376
+        ],
+        [
+          321,
+          396
+        ],
+        [
+          319,
+          366
+        ],
+        [
+          306,
+          407
+        ],
+        [
+          300,
+          404
+        ],
+        [
+          297,
+          378
+        ],
+        [
+          327,
+          403
+        ],
+        [
+          296,
+          402
+        ],
+        [
+          306,
+          400
+        ],
+        [
+          308,
+          392
+        ],
+        [
+          315,
+          369
+        ],
+        [
+          318,
+          408
+        ],
+        [
+          285,
+          420
+        ],
+        [
+          298,
+          417
+        ],
+        [
+          292,
+          371
+        ],
+        [
+          319,
+          399
+        ],
+        [
+          310,
+          383
+        ],
+        [
+          280,
+          378
+        ],
+        [
+          282,
+          378
+        ],
+        [
+          288,
+          401
+        ],
+        [
+          297,
+          407
+        ],
+        [
+          313,
+          371
+        ],
+        [
+          296,
+          387
+        ],
+        [
+          289,
+          381
+        ]
+      ],
+      "personality_traits": {
+        "consistency": "consistent",
+        "activity_preference": "disengaged",
+        "social_level": "low"
+      }
+    },
+    "Person_3": {
+      "total_frames": 51,
+      "active_frames": 26,
+      "activity_rate": 0.5098039215686274,
+      "average_engagement": 0.552752724633998,
+      "activity_distribution": {
+        "highly_engaged": 19,
+        "low_engagement": 15,
+        "moderately_engaged": 7,
+        "disengaged": 10
+      },
+      "interaction_count": 0,
+      "motion_trajectory": [
+        [
+          452,
+          178
+        ],
+        [
+          447,
+          166
+        ],
+        [
+          428,
+          206
+        ],
+        [
+          468,
+          208
+        ],
+        [
+          468,
+          177
+        ],
+        [
+          467,
+          177
+        ],
+        [
+          449,
+          200
+        ],
+        [
+          443,
+          210
+        ],
+        [
+          453,
+          195
+        ],
+        [
+          438,
+          168
+        ],
+        [
+          462,
+          212
+        ],
+        [
+          435,
+          173
+        ],
+        [
+          473,
+          171
+        ],
+        [
+          452,
+          199
+        ],
+        [
+          446,
+          185
+        ],
+        [
+          441,
+          186
+        ],
+        [
+          427,
+          209
+        ],
+        [
+          450,
+          168
+        ],
+        [
+          468,
+          186
+        ],
+        [
+          451,
+          182
+        ],
+        [
+          441,
+          205
+        ],
+        [
+          423,
+          174
+        ],
+        [
+          463,
+          205
+        ],
+        [
+          452,
+          211
+        ],
+        [
+          439,
+          194
+        ],
+        [
+          424,
+          174
+        ],
+        [
+          426,
+          169
+        ],
+        [
+          463,
+          203
+        ],
+        [
+          449,
+          180
+        ],
+        [
+          454,
+          213
+        ],
+        [
+          463,
+          175
+        ],
+        [
+          442,
+          166
+        ],
+        [
+          432,
+          167
+        ],
+        [
+          455,
+          206
+        ],
+        [
+          445,
+          187
+        ],
+        [
+          451,
+          206
+        ],
+        [
+          451,
+          158
+        ],
+        [
+          451,
+          190
+        ],
+        [
+          423,
+          185
+        ],
+        [
+          460,
+          193
+        ],
+        [
+          452,
+          169
+        ],
+        [
+          435,
+          210
+        ],
+        [
+          440,
+          202
+        ],
+        [
+          468,
+          176
+        ],
+        [
+          438,
+          179
+        ],
+        [
+          441,
+          196
+        ],
+        [
+          474,
+          195
+        ],
+        [
+          439,
+          189
+        ],
+        [
+          473,
+          195
+        ],
+        [
+          451,
+          171
+        ],
+        [
+          433,
+          172
+        ]
+      ],
+      "personality_traits": {
+        "consistency": "variable",
+        "activity_preference": "highly_engaged",
+        "social_level": "low"
+      }
+    },
+    "Person_4": {
+      "total_frames": 38,
+      "active_frames": 4,
+      "activity_rate": 0.10526315789473684,
+      "average_engagement": 0.26789207577317337,
+      "activity_distribution": {
+        "low_engagement": 12,
+        "disengaged": 22,
+        "moderately_engaged": 4
+      },
+      "interaction_count": 0,
+      "motion_trajectory": [
+        [
+          582,
+          390
+        ],
+        [
+          613,
+          390
+        ],
+        [
+          597,
+          395
+        ],
+        [
+          598,
+          398
+        ],
+        [
+          595,
+          378
+        ],
+        [
+          603,
+          368
+        ],
+        [
+          581,
+          380
+        ],
+        [
+          626,
+          409
+        ],
+        [
+          586,
+          381
+        ],
+        [
+          591,
+          388
+        ],
+        [
+          611,
+          394
+        ],
+        [
+          592,
+          401
+        ],
+        [
+          588,
+          408
+        ],
+        [
+          604,
+          382
+        ],
+        [
+          597,
+          366
+        ],
+        [
+          593,
+          410
+        ],
+        [
+          596,
+          383
+        ],
+        [
+          600,
+          371
+        ],
+        [
+          617,
+          397
+        ],
+        [
+          613,
+          385
+        ],
+        [
+          604,
+          404
+        ],
+        [
+          602,
+          375
+        ],
+        [
+          594,
+          384
+        ],
+        [
+          618,
+          391
+        ],
+        [
+          591,
+          375
+        ],
+        [
+          586,
+          355
+        ],
+        [
+          607,
+          382
+        ],
+        [
+          606,
+          389
+        ],
+        [
+          593,
+          372
+        ],
+        [
+          595,
+          393
+        ],
+        [
+          612,
+          380
+        ],
+        [
+          595,
+          400
+        ],
+        [
+          588,
+          376
+        ],
+        [
+          618,
+          375
+        ],
+        [
+          607,
+          394
+        ],
+        [
+          601,
+          413
+        ],
+        [
+          605,
+          399
+        ],
+        [
+          588,
+          357
+        ]
+      ],
+      "personality_traits": {
+        "consistency": "consistent",
+        "activity_preference": "disengaged",
+        "social_level": "low"
+      }
+    },
+    "Person_5": {
+      "total_frames": 32,
+      "active_frames": 19,
+      "activity_rate": 0.59375,
+      "average_engagement": 0.5415451127812243,
+      "activity_distribution": {
+        "low_engagement": 7,
+        "moderately_engaged": 9,
+        "highly_engaged": 10,
+        "disengaged": 6
+      },
+      "interaction_count": 0,
+      "motion_trajectory": [
+        [
+          747,
+          195
+        ],
+        [
+          740,
+          204
+        ],
+        [
+          734,
+          190
+        ],
+        [
+          768,
+          202
+        ],
+        [
+          747,
+          208
+        ],
+        [
+          754,
+          171
+        ],
+        [
+          733,
+          205
+        ],
+        [
+          749,
+          174
+        ],
+        [
+          748,
+          167
+        ],
+        [
+          769,
+          187
+        ],
+        [
+          738,
+          208
+        ],
+        [
+          732,
+          172
+        ],
+        [
+          746,
+          179
+        ],
+        [
+          747,
+          191
+        ],
+        [
+          766,
+          187
+        ],
+        [
+          757,
+          184
+        ],
+        [
+          769,
+          208
+        ],
+        [
+          759,
+          181
+        ],
+        [
+          772,
+          181
+        ],
+        [
+          755,
+          179
+        ],
+        [
+          739,
+          183
+        ],
+        [
+          744,
+          173
+        ],
+        [
+          726,
+          210
+        ],
+        [
+          745,
+          193
+        ],
+        [
+          744,
+          195
+        ],
+        [
+          739,
+          189
+        ],
+        [
+          757,
+          178
+        ],
+        [
+          747,
+          178
+        ],
+        [
+          736,
+          180
+        ],
+        [
+          747,
+          185
+        ],
+        [
+          739,
+          187
+        ],
+        [
+          750,
+          185
+        ]
+      ],
+      "personality_traits": {
+        "consistency": "variable",
+        "activity_preference": "highly_engaged",
+        "social_level": "low"
+      }
+    },
+    "Person_6": {
+      "total_frames": 13,
+      "active_frames": 2,
+      "activity_rate": 0.15384615384615385,
+      "average_engagement": 0.3594100539646576,
+      "activity_distribution": {
+        "disengaged": 5,
+        "low_engagement": 6,
+        "moderately_engaged": 2
+      },
+      "interaction_count": 0,
+      "motion_trajectory": [
+        [
+          879,
+          370
+        ],
+        [
+          897,
+          368
+        ],
+        [
+          896,
+          369
+        ],
+        [
+          894,
+          402
+        ],
+        [
+          915,
+          393
+        ],
+        [
+          909,
+          375
+        ],
+        [
+          888,
+          383
+        ],
+        [
+          917,
+          369
+        ],
+        [
+          904,
+          395
+        ],
+        [
+          909,
+          410
+        ],
+        [
+          898,
+          415
+        ],
+        [
+          888,
+          385
+        ],
+        [
+          920,
+          358
+        ]
+      ],
+      "personality_traits": {
+        "consistency": "consistent",
+        "activity_preference": "low_engagement",
+        "social_level": "low"
+      }
+    }
+  },
+  "video_analysis": {
+    "total_people": 6,
+    "total_interactions": 0,
+    "total_objects": 92,
+    "average_engagement": 0.4170913790856796,
+    "interaction_types": {},
+    "activity_timeline": [
+      {
+        "timestamp": 0.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.593072434333791
+      },
+      {
+        "timestamp": 3.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.4800219178809631
+      },
+      {
+        "timestamp": 6.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.23935539849410467
+      },
+      {
+        "timestamp": 9.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.46461364575721353
+      },
+      {
+        "timestamp": 12.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.31882237847723477
+      },
+      {
+        "timestamp": 15.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.5379445638372478
+      },
+      {
+        "timestamp": 18.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.5326006036052912
+      },
+      {
+        "timestamp": 21.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.7555355969328149
+      },
+      {
+        "timestamp": 24.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.33098795522170554
+      },
+      {
+        "timestamp": 27.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.26315359836910324
+      },
+      {
+        "timestamp": 30.0,
+        "people_count": 4,
+        "interaction_count": 0,
+        "avg_engagement": 0.6060241098427479
+      },
+      {
+        "timestamp": 33.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.5044375274084384
+      },
+      {
+        "timestamp": 36.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.3832255845921545
+      },
+      {
+        "timestamp": 39.0,
+        "people_count": 4,
+        "interaction_count": 0,
+        "avg_engagement": 0.45122446780684605
+      },
+      {
+        "timestamp": 42.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.38804672072681806
+      },
+      {
+        "timestamp": 45.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.6266458533298795
+      },
+      {
+        "timestamp": 48.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.16017028835844593
+      },
+      {
+        "timestamp": 51.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.34410432401463625
+      },
+      {
+        "timestamp": 54.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.4015994070220869
+      },
+      {
+        "timestamp": 57.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.4084549685499716
+      },
+      {
+        "timestamp": 60.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.5582857449541793
+      },
+      {
+        "timestamp": 63.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.24849081150628383
+      },
+      {
+        "timestamp": 66.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.4904092948251355
+      },
+      {
+        "timestamp": 69.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.5246930344274424
+      },
+      {
+        "timestamp": 72.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.5158852628957699
+      },
+      {
+        "timestamp": 75.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.34215398667598446
+      },
+      {
+        "timestamp": 78.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.30087079431022584
+      },
+      {
+        "timestamp": 81.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.25602939925445334
+      },
+      {
+        "timestamp": 84.0,
+        "people_count": 4,
+        "interaction_count": 0,
+        "avg_engagement": 0.3465928503466594
+      },
+      {
+        "timestamp": 87.0,
+        "people_count": 4,
+        "interaction_count": 0,
+        "avg_engagement": 0.5104564910500993
+      },
+      {
+        "timestamp": 90.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.4548859205255656
+      },
+      {
+        "timestamp": 93.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.47604607226700796
+      },
+      {
+        "timestamp": 96.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.27453194847581974
+      },
+      {
+        "timestamp": 99.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.4532327907694958
+      },
+      {
+        "timestamp": 102.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.3655262647455908
+      },
+      {
+        "timestamp": 105.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.5542530479674344
+      },
+      {
+        "timestamp": 108.0,
+        "people_count": 4,
+        "interaction_count": 0,
+        "avg_engagement": 0.34591991111235376
+      },
+      {
+        "timestamp": 111.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.5565998900788609
+      },
+      {
+        "timestamp": 114.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.42404688462971823
+      },
+      {
+        "timestamp": 117.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.6267094480675858
+      },
+      {
+        "timestamp": 120.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.4656605935593673
+      },
+      {
+        "timestamp": 123.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.2971204266676473
+      },
+      {
+        "timestamp": 126.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.2871123636199971
+      },
+      {
+        "timestamp": 129.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.4318140757127312
+      },
+      {
+        "timestamp": 132.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.7327747176740856
+      },
+      {
+        "timestamp": 135.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.4748308144401194
+      },
+      {
+        "timestamp": 138.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.35897543871976634
+      },
+      {
+        "timestamp": 141.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.5660167208121897
+      },
+      {
+        "timestamp": 144.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.37561589880040697
+      },
+      {
+        "timestamp": 147.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.36319676767937087
+      },
+      {
+        "timestamp": 150.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.47319395559897953
+      },
+      {
+        "timestamp": 153.0,
+        "people_count": 4,
+        "interaction_count": 0,
+        "avg_engagement": 0.39876819900624494
+      },
+      {
+        "timestamp": 156.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.3872643240897747
+      },
+      {
+        "timestamp": 159.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.4551223034374488
+      },
+      {
+        "timestamp": 162.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.3637864792241015
+      },
+      {
+        "timestamp": 165.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.2703284172885011
+      },
+      {
+        "timestamp": 168.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.36313220829159365
+      },
+      {
+        "timestamp": 171.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.5440161649818871
+      },
+      {
+        "timestamp": 174.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.3782551524299629
+      },
+      {
+        "timestamp": 177.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.22151735294524624
+      },
+      {
+        "timestamp": 180.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.5184664667247688
+      },
+      {
+        "timestamp": 183.0,
+        "people_count": 6,
+        "interaction_count": 0,
+        "avg_engagement": 0.3672583820680526
+      },
+      {
+        "timestamp": 186.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.17331462180138743
+      },
+      {
+        "timestamp": 189.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.235293200373837
+      },
+      {
+        "timestamp": 192.0,
+        "people_count": 5,
+        "interaction_count": 0,
+        "avg_engagement": 0.32754539014119083
+      },
+      {
+        "timestamp": 195.0,
+        "people_count": 2,
+        "interaction_count": 0,
+        "avg_engagement": 0.41490260491770453
+      },
+      {
+        "timestamp": 198.0,
+        "people_count": 3,
+        "interaction_count": 0,
+        "avg_engagement": 0.4830157988723178
+      }
+    ],
+    "engagement_trends": {
+      "trend": "decreasing",
+      "peak_engagement": 0.7555355969328149,
+      "lowest_engagement": 0.16017028835844593,
+      "engagement_variance": 0.01548448403702896
+    }
+  },
+  "interaction_analysis": [],
+  "object_analysis": [
+    {
+      "type": "face",
+      "bbox": [
+        "525",
+        "355",
+        "108",
+        "108"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "579",
+        "409"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "202",
+        "248",
+        "74",
+        "74"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "239",
+        "285"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "250",
+        "101",
+        "27",
+        "27"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "263",
+        "114"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "411",
+        "359",
+        "56",
+        "56"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "439",
+        "387"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "909",
+        "629",
+        "51",
+        "51"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "934",
+        "654"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "410",
+        "360",
+        "45",
+        "45"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "432",
+        "382"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "147",
+        "398",
+        "28",
+        "28"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "161",
+        "412"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "338",
+        "201",
+        "95",
+        "95"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "385",
+        "248"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "327",
+        "193",
+        "120",
+        "120"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "387",
+        "253"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "344",
+        "414",
+        "32",
+        "32"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "360",
+        "430"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "463",
+        "409",
+        "46",
+        "46"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "486",
+        "432"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "322",
+        "195",
+        "118",
+        "118"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "381",
+        "254"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "198",
+        "387",
+        "27",
+        "27"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "211",
+        "400"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "322",
+        "192",
+        "128",
+        "128"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "386",
+        "256"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "169",
+        "393",
+        "118",
+        "118"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "228",
+        "452"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "400",
+        "369",
+        "46",
+        "46"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "423",
+        "392"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "785",
+        "272",
+        "81",
+        "81"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "825",
+        "312"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "475",
+        "216",
+        "81",
+        "81"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "515",
+        "256"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "458",
+        "531",
+        "27",
+        "27"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "471",
+        "544"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "199",
+        "390",
+        "24",
+        "24"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "211",
+        "402"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "333",
+        "180",
+        "62",
+        "62"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "364",
+        "211"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "182",
+        "377",
+        "94",
+        "94"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "229",
+        "424"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "161",
+        "274",
+        "117",
+        "117"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "219",
+        "332"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "766",
+        "313",
+        "29",
+        "29"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "780",
+        "327"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "781",
+        "300",
+        "48",
+        "48"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "805",
+        "324"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "788",
+        "302",
+        "46",
+        "46"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "811",
+        "325"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "330",
+        "176",
+        "71",
+        "71"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "365",
+        "211"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "606",
+        "431",
+        "46",
+        "46"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "629",
+        "454"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "150",
+        "392",
+        "28",
+        "28"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "164",
+        "406"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "641",
+        "392",
+        "52",
+        "52"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "667",
+        "418"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "334",
+        "315",
+        "114",
+        "114"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "391",
+        "372"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "151",
+        "392",
+        "26",
+        "26"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "164",
+        "405"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "150",
+        "390",
+        "28",
+        "28"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "164",
+        "404"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "604",
+        "441",
+        "66",
+        "66"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "637",
+        "474"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "242",
+        "104",
+        "27",
+        "27"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "255",
+        "117"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "302",
+        "197",
+        "56",
+        "56"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "330",
+        "225"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "196",
+        "436",
+        "27",
+        "27"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "209",
+        "449"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "579",
+        "362",
+        "53",
+        "53"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "605",
+        "388"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "191",
+        "261",
+        "144",
+        "144"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "263",
+        "333"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "455",
+        "235",
+        "89",
+        "89"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "499",
+        "279"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "205",
+        "249",
+        "71",
+        "71"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "240",
+        "284"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "245",
+        "241",
+        "72",
+        "72"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "281",
+        "277"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "448",
+        "232",
+        "97",
+        "97"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "496",
+        "280"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "339",
+        "117",
+        "26",
+        "26"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "352",
+        "130"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "228",
+        "235",
+        "88",
+        "88"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "272",
+        "279"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "321",
+        "122",
+        "27",
+        "27"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "334",
+        "135"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "324",
+        "120",
+        "27",
+        "27"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "337",
+        "133"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "232",
+        "233",
+        "89",
+        "89"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "276",
+        "277"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "453",
+        "234",
+        "93",
+        "93"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "499",
+        "280"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "456",
+        "236",
+        "89",
+        "89"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "500",
+        "280"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "923",
+        "644",
+        "48",
+        "48"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "947",
+        "668"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "458",
+        "237",
+        "87",
+        "87"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "501",
+        "280"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "453",
+        "233",
+        "94",
+        "94"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "500",
+        "280"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "783",
+        "301",
+        "47",
+        "47"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "806",
+        "324"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "454",
+        "233",
+        "96",
+        "96"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "502",
+        "281"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "287",
+        "166",
+        "48",
+        "48"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "311",
+        "190"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "784",
+        "300",
+        "49",
+        "49"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "808",
+        "324"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "453",
+        "234",
+        "95",
+        "95"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "500",
+        "281"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "784",
+        "299",
+        "49",
+        "49"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "808",
+        "323"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "454",
+        "234",
+        "93",
+        "93"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "500",
+        "280"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "207",
+        "120",
+        "142",
+        "142"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "278",
+        "191"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "451",
+        "233",
+        "95",
+        "95"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "498",
+        "280"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "923",
+        "642",
+        "48",
+        "48"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "947",
+        "666"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "110",
+        "302",
+        "53",
+        "53"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "136",
+        "328"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "201",
+        "522",
+        "50",
+        "50"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "226",
+        "547"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "781",
+        "298",
+        "52",
+        "52"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "807",
+        "324"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "454",
+        "232",
+        "97",
+        "97"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "502",
+        "280"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "922",
+        "644",
+        "49",
+        "49"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "946",
+        "668"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "780",
+        "299",
+        "51",
+        "51"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "805",
+        "324"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "784",
+        "299",
+        "50",
+        "50"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "809",
+        "324"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "456",
+        "236",
+        "92",
+        "92"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "502",
+        "282"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "787",
+        "302",
+        "47",
+        "47"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "810",
+        "325"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "454",
+        "239",
+        "86",
+        "86"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "497",
+        "282"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "787",
+        "302",
+        "46",
+        "46"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "810",
+        "325"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "785",
+        "301",
+        "49",
+        "49"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "809",
+        "325"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "785",
+        "300",
+        "48",
+        "48"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "809",
+        "324"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "1080",
+        "631",
+        "25",
+        "25"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "1092",
+        "643"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "622",
+        "636",
+        "29",
+        "29"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "636",
+        "650"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "912",
+        "210",
+        "47",
+        "47"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "935",
+        "233"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "1283",
+        "9",
+        "62",
+        "62"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "1314",
+        "40"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "594",
+        "628",
+        "36",
+        "36"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "612",
+        "646"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "86",
+        "224",
+        "135",
+        "135"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "153",
+        "291"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "922",
+        "642",
+        "46",
+        "46"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "945",
+        "665"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "789",
+        "302",
+        "45",
+        "45"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "811",
+        "324"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "453",
+        "236",
+        "91",
+        "91"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "498",
+        "281"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "290",
+        "218",
+        "68",
+        "68"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "324",
+        "252"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "214",
+        "498",
+        "95",
+        "95"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "261",
+        "545"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "922",
+        "642",
+        "50",
+        "50"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "947",
+        "667"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "215",
+        "499",
+        "94",
+        "94"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "262",
+        "546"
+      ]
+    },
+    {
+      "type": "eye",
+      "bbox": [
+        "295",
+        "142",
+        "29",
+        "29"
+      ],
+      "confidence": 0.7,
+      "center": [
+        "309",
+        "156"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "428",
+        "234",
+        "74",
+        "74"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "465",
+        "271"
+      ]
+    },
+    {
+      "type": "face",
+      "bbox": [
+        "216",
+        "501",
+        "92",
+        "92"
+      ],
+      "confidence": 0.8,
+      "center": [
+        "262",
+        "547"
+      ]
+    }
+  ],
+  "activity_timeline": [
+    {
+      "timestamp": 0.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.593072434333791
+    },
+    {
+      "timestamp": 3.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.4800219178809631
+    },
+    {
+      "timestamp": 6.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.23935539849410467
+    },
+    {
+      "timestamp": 9.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.46461364575721353
+    },
+    {
+      "timestamp": 12.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.31882237847723477
+    },
+    {
+      "timestamp": 15.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.5379445638372478
+    },
+    {
+      "timestamp": 18.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.5326006036052912
+    },
+    {
+      "timestamp": 21.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.7555355969328149
+    },
+    {
+      "timestamp": 24.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.33098795522170554
+    },
+    {
+      "timestamp": 27.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.26315359836910324
+    },
+    {
+      "timestamp": 30.0,
+      "people_count": 4,
+      "interaction_count": 0,
+      "avg_engagement": 0.6060241098427479
+    },
+    {
+      "timestamp": 33.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.5044375274084384
+    },
+    {
+      "timestamp": 36.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.3832255845921545
+    },
+    {
+      "timestamp": 39.0,
+      "people_count": 4,
+      "interaction_count": 0,
+      "avg_engagement": 0.45122446780684605
+    },
+    {
+      "timestamp": 42.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.38804672072681806
+    },
+    {
+      "timestamp": 45.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.6266458533298795
+    },
+    {
+      "timestamp": 48.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.16017028835844593
+    },
+    {
+      "timestamp": 51.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.34410432401463625
+    },
+    {
+      "timestamp": 54.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.4015994070220869
+    },
+    {
+      "timestamp": 57.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.4084549685499716
+    },
+    {
+      "timestamp": 60.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.5582857449541793
+    },
+    {
+      "timestamp": 63.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.24849081150628383
+    },
+    {
+      "timestamp": 66.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.4904092948251355
+    },
+    {
+      "timestamp": 69.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.5246930344274424
+    },
+    {
+      "timestamp": 72.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.5158852628957699
+    },
+    {
+      "timestamp": 75.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.34215398667598446
+    },
+    {
+      "timestamp": 78.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.30087079431022584
+    },
+    {
+      "timestamp": 81.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.25602939925445334
+    },
+    {
+      "timestamp": 84.0,
+      "people_count": 4,
+      "interaction_count": 0,
+      "avg_engagement": 0.3465928503466594
+    },
+    {
+      "timestamp": 87.0,
+      "people_count": 4,
+      "interaction_count": 0,
+      "avg_engagement": 0.5104564910500993
+    },
+    {
+      "timestamp": 90.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.4548859205255656
+    },
+    {
+      "timestamp": 93.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.47604607226700796
+    },
+    {
+      "timestamp": 96.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.27453194847581974
+    },
+    {
+      "timestamp": 99.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.4532327907694958
+    },
+    {
+      "timestamp": 102.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.3655262647455908
+    },
+    {
+      "timestamp": 105.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.5542530479674344
+    },
+    {
+      "timestamp": 108.0,
+      "people_count": 4,
+      "interaction_count": 0,
+      "avg_engagement": 0.34591991111235376
+    },
+    {
+      "timestamp": 111.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.5565998900788609
+    },
+    {
+      "timestamp": 114.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.42404688462971823
+    },
+    {
+      "timestamp": 117.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.6267094480675858
+    },
+    {
+      "timestamp": 120.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.4656605935593673
+    },
+    {
+      "timestamp": 123.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.2971204266676473
+    },
+    {
+      "timestamp": 126.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.2871123636199971
+    },
+    {
+      "timestamp": 129.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.4318140757127312
+    },
+    {
+      "timestamp": 132.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.7327747176740856
+    },
+    {
+      "timestamp": 135.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.4748308144401194
+    },
+    {
+      "timestamp": 138.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.35897543871976634
+    },
+    {
+      "timestamp": 141.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.5660167208121897
+    },
+    {
+      "timestamp": 144.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.37561589880040697
+    },
+    {
+      "timestamp": 147.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.36319676767937087
+    },
+    {
+      "timestamp": 150.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.47319395559897953
+    },
+    {
+      "timestamp": 153.0,
+      "people_count": 4,
+      "interaction_count": 0,
+      "avg_engagement": 0.39876819900624494
+    },
+    {
+      "timestamp": 156.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.3872643240897747
+    },
+    {
+      "timestamp": 159.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.4551223034374488
+    },
+    {
+      "timestamp": 162.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.3637864792241015
+    },
+    {
+      "timestamp": 165.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.2703284172885011
+    },
+    {
+      "timestamp": 168.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.36313220829159365
+    },
+    {
+      "timestamp": 171.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.5440161649818871
+    },
+    {
+      "timestamp": 174.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.3782551524299629
+    },
+    {
+      "timestamp": 177.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.22151735294524624
+    },
+    {
+      "timestamp": 180.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.5184664667247688
+    },
+    {
+      "timestamp": 183.0,
+      "people_count": 6,
+      "interaction_count": 0,
+      "avg_engagement": 0.3672583820680526
+    },
+    {
+      "timestamp": 186.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.17331462180138743
+    },
+    {
+      "timestamp": 189.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.235293200373837
+    },
+    {
+      "timestamp": 192.0,
+      "people_count": 5,
+      "interaction_count": 0,
+      "avg_engagement": 0.32754539014119083
+    },
+    {
+      "timestamp": 195.0,
+      "people_count": 2,
+      "interaction_count": 0,
+      "avg_engagement": 0.41490260491770453
+    },
+    {
+      "timestamp": 198.0,
+      "people_count": 3,
+      "interaction_count": 0,
+      "avg_engagement": 0.4830157988723178
+    }
+  ]
+}
